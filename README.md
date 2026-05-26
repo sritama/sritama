@@ -1,8 +1,8 @@
 ### Hi 👋, I'm Sritama
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/yourprofile)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sritama-paul/)
 [![Website](https://img.shields.io/badge/Website-0A6CC2?style=flat-square&logo=google-chrome&logoColor=white)](https://sritama.github.io)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:your@email.com)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:sritama@email.com)
 
 Backend / Platform Engineer passionate about distributed systems, infrastructure, and building tools that make engineers' lives easier.
 
@@ -10,15 +10,6 @@ Backend / Platform Engineer passionate about distributed systems, infrastructure
 - ✍️ I write about platform engineering, distributed systems, and Go on my [blog](https://sritama.github.io/post/)
 - 🌱 Currently exploring Kubernetes internals and observability tooling
 - 📍 San Francisco Bay Area, CA
-
----
-
-### 📕 Latest Blog Posts
-
-<!-- BLOG-POST-LIST:START -->
-<!-- BLOG-POST-LIST:END -->
-
-> Auto-updated via [blog-post-workflow](https://github.com/gautamkrishnar/blog-post-workflow) · [See all posts →](https://sritama.github.io/post/)
 
 ---
 
@@ -44,7 +35,20 @@ Backend / Platform Engineer passionate about distributed systems, infrastructure
 
 ---
 
+### 📕 Latest Blog Posts
+
+<!-- BLOG-POST-LIST:START -->
+<!-- BLOG-POST-LIST:END -->
+
+> Auto-updated via [blog-post-workflow](https://github.com/gautamkrishnar/blog-post-workflow) · [See all posts →](https://sritama.github.io/post/)
+
+---
+
 ### 📊 GitHub Stats
 
-![sritama's GitHub stats](https://github-readme-stats.vercel.app/api?username=sritama&show_icons=true&theme=default&hide_border=true&count_private=true)
+![GitHub Metrics](github-metrics.svg)
 
+### 📊 GitHub Stats
+
+[![GitHub Streak](https://streak-stats.demolab.com?user=sritama&theme=default&hide_border=true)](https://git.io/streak-stats)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sritama&layout=compact&hide_border=true&langs_count=6)
